@@ -2,3 +2,5 @@ rating-api
 icons
 certin-api
 .DS_Store
+*.tar.gz
+*.zip
