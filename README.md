@@ -60,10 +60,10 @@ The array contains the number of 1, 2, 3, 4, and 5-star votes respectively.
 For local development, use filesystem persistence:
 
 ```bash
-export RATINGS_STORAGE_URI=file://./data
-
-go mod tidy
-go test ./...
+IMAGE_BASE_URL=https://storage.googleapis.com/clz-certin/images \
+RATINGS_STORAGE_URI=file://./data \
+CORS_ALLOWED_ORIGINS="http://localhost:1313,http://127.0.0.1:1313" \
+PORT=8080 \
 go run .
 ```
 
