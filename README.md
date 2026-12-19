@@ -434,9 +434,18 @@ For example, add a rating ID to the page front matter:
 ```yaml
 ---
 title: "My Article"
-rating_id: "my-article"
+rating_id: "unique-reference-001"
+topics: [adk, go]
+product_id: gcp
 ---
 ```
+
+Where:
+
+* Title - Content Title
+* rating_id - unique identifier for the content
+* topics - tags to apply to the content
+* product_id - badge image to apply
 
 The aggregate rating can then be embedded directly:
 
